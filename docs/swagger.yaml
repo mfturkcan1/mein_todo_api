@@ -1,0 +1,8 @@
+info:
+  contact: {}
+  description: API documentation for Mein-Td API services
+  termsOfService: http://swagger.io/terms/
+  title: Mein-Td API
+  version: 1.0.0
+paths: {}
+swagger: "2.0"
